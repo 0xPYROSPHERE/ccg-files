@@ -1229,6 +1229,7 @@ async function startGame() {
 
         $("fullscreenButton").onclick = () => {
             unityInstance.SetFullscreen(1);
+            navigator.keyboard.lock(['Escape']);
         };
 
         console.log(
